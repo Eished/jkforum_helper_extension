@@ -6,11 +6,11 @@
   },
   "channels": {
     "stable": {
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "minSupported": "1.0.0",
-      "releasedAt": "2026-11-11T11:02:32.912Z",
+      "releasedAt": "2026-12-01T08:24:30.094Z",
       "download": {
-        "zip": "https://github.com/Eished/jkforum_helper_extension/releases/download/1.2.0/crx-jkf-helper-extension-1.2.0.zip"
+        "zip": "https://github.com/Eished/jkforum_helper_extension/releases/download/1.2.1/crx-jkf-helper-extension-1.2.1.zip"
       },
       "changelog": [
         "请查看 GitHub Release 页面"
@@ -19,7 +19,7 @@
     }
   },
   "meta": {
-    "generatedAt": "2026-11-11T11:02:32.912Z",
+    "generatedAt": "2026-12-01T08:24:30.094Z",
     "ttl": 3600
   }
 }
