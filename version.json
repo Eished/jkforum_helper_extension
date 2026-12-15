@@ -8,7 +8,7 @@
     "stable": {
       "latest": "1.3.0",
       "minSupported": "1.0.0",
-      "releasedAt": "2026-12-10T12:04:06.786Z",
+      "releasedAt": "2026-12-15T05:52:19.225Z",
       "download": {
         "zip": "https://github.com/Eished/jkforum_helper_extension/releases/download/1.3.0/crx-jkf-helper-extension-1.3.0.zip"
       },
@@ -19,7 +19,7 @@
     }
   },
   "meta": {
-    "generatedAt": "2026-12-10T12:04:06.786Z",
+    "generatedAt": "2026-12-15T05:52:19.225Z",
     "ttl": 3600
   }
 }
