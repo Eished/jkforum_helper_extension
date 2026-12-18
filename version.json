@@ -6,22 +6,22 @@
   },
   "channels": {
     "stable": {
-      "latest": "1.3.0",
+      "latest": "1.3.1",
       "minSupported": "1.0.0",
-      "releasedAt": "2026-12-15T06:00:00.000Z",
+      "releasedAt": "2026-12-18T06:30:00.000Z",
       "download": {
-        "zip": "https://github.com/Eished/jkforum_helper_extension/releases/download/1.3.0/crx-jkf-helper-extension-1.3.0.zip"
+        "zip": "https://github.com/Eished/jkforum_helper_extension/releases/download/1.3.1/crx-jkf-helper-extension-1.3.1.zip"
       },
       "changelog": [
-        "靜默登入不跳分頁，效能更省記憶體",
-        "新增每日任務進度與標題列更新提示",
-        "優化任務詳情與穩定度，新增登出鍵"
+        "更新自動續跑，空閒允許電腦休眠",
+        "切號隔離防誤跑，每日任務更穩定",
+        "內嵌視窗取代彈窗，管理頁不報錯"
       ],
       "forceUpdate": false
     }
   },
   "meta": {
-    "generatedAt": "2026-12-15T06:00:00.000Z",
+    "generatedAt": "2026-12-18T06:30:00.000Z",
     "ttl": 3600
   }
 }
